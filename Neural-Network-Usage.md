@@ -6,8 +6,10 @@ The [VSGAN](https://gitlab.com/imPRAGMA/VSGAN) VapourSynth plugin feeds VapourSy
 * https://gitlab.com/imPRAGMA/VSGAN/wikis/Usage
 * https://forum.doom9.org/showthread.php?t=176961
 
-The GameUpscale Wiki hosts quite a few specific and general purpose models: https://upscale.wiki/wiki/Model_Database
-You can take a peek at models others are working on in the GameUpscale Discord: https://discord.gg/xS39yR8
+The GameUpscale Wiki hosts quite a few specific and general purpose models: 
+* https://upscale.wiki/wiki/Model_Database
+You can take a peek at models others are working on in the GameUpscale Discord: 
+* https://discord.gg/xS39yR8
 
 Note that VSGAN will run on the CPU, but it's _very_ slow. A CPU only version will be installed with AMD and Intel graphics cards. Also note that, as of the time of this writing, all input will be converted to 8 bits before processing. 
 
