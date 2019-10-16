@@ -44,4 +44,5 @@ upscaled = mvf.SSIM_downsample(upscaled, w = 1920, h = 1080)
 upscaled = mvf.ToYUV(upscaled, css="420", depth=10)
 
 #output the clip
-upscaled.set_output()```
+upscaled.set_output()
+```
