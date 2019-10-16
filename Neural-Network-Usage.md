@@ -8,6 +8,7 @@ The [VSGAN](https://gitlab.com/imPRAGMA/VSGAN) VapourSynth plugin feeds VapourSy
 
 The GameUpscale Wiki hosts quite a few specific and general purpose models: 
 * https://upscale.wiki/wiki/Model_Database
+
 You can take a peek at models others are working on in the GameUpscale Discord: 
 * https://discord.gg/xS39yR8
 
