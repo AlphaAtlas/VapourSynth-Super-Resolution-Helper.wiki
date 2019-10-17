@@ -24,13 +24,16 @@ Just change the setting itself, not the setting name.
 
 * You can give VapourSynth more RAM to play with using #core.max_cache_size = (size in MB).
 
-The heart of the script (which behaves like a regular VapourSynth script are the "ImageProcess" and "AlphaProcess" functions. VapourSynth filters don't like sequences of images with mismatched formats, so the script groups images into clips sorted by their size and type, and calls those functions on each clip. 
+The "ImageProcess" and "AlphaProcess" functions are where the filtering happens. VapourSynth filters don't like sequences of images with mismatched formats, so before VapourSynth starts, a script groups images into clips sorted by their size and type, and calls those two functions on each clip. 
 
 * "ImageProcess" handles the color planes of your image.
 
-* "AlphaProcess" processes the alpha layer as a grayscale image. If the size doesn't match, it'll be scaled with Spline36 to match the processed images, and if something else is off (like, for example, turning the alpha layer into an RGB image), VapourSynth will get angry and tell you what's wrong.  
-
-* Don't forget that everything in "ImageProcess" and "AlphaProcess" has to be tabbed exactly once!
+* "AlphaProcess" processes the alpha layer as a grayscale image. If the size doesn't match, it'll be scaled with Spline36 to match the processed images, and if something else is off (like, for example, turning the alpha layer into an RGB image), VapourSynth will get angry and tell you what's wrong. 
 
 "clip = helper.ProcessImages(ImageProcess, AlphaProcess, settings, **settings)" actually runs and writes everything, and "clip" is now a stream of frames with all your images, padded to the size of whatever the biggest image is, and converted to 10 bit RGB. If you want to do something to this stream, for whatever reason, do it after this function and before clip.set_output()
+
+### Random Tips
  
+* Don't forget that everything in "ImageProcess" and "AlphaProcess" has to be tabbed exactly once!
+
+* Some VapourSynth filters have a temporal component, meaning they work with more than one frame. This can be problematic with image processing scripts, so check your script with a single input image.
