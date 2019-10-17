@@ -50,4 +50,10 @@ upscaled.set_output()
 You can check your script (in which case errors will be spit out at the bottom) or try to preview it:
 
 ![MissingImage](https://raw.githubusercontent.com/AlphaAtlas/VSSH-Wiki-Images/master/images/VSMenu.jpg)
+
+![MissingImage](https://github.com/AlphaAtlas/VSSH-Wiki-Images/raw/master/images/VSWindow.JPG)
  
+You can pan through your video or sequences of images with the arrow keys or by clicking on the bar. If you have any kind of before/after preview built into your script, tapping the left and right arrow keys is a great way to compare images. You can also zoom into your media with integer scaling.
+
+
+If you don't want to use [VSPipe](http://www.vapoursynth.com/doc/vspipe.html) directly, you can queue up video encoding jobs. If you're batch processing images, you can use the "benchmark" function, as imwri will write images without piping them out of VapourSynth. 
