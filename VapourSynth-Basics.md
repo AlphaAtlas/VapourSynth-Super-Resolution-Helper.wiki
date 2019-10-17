@@ -47,6 +47,10 @@ upscaled = mvf.ToYUV(upscaled, css="420", depth=10)
 upscaled.set_output()
 ```
 
+Other notes:
+
+* Python is tab/space sensetive. So if you hav
+
 You can check your script (in which case errors will be spit out at the bottom) or try to preview it:
 
 ![MissingImage](https://raw.githubusercontent.com/AlphaAtlas/VSSH-Wiki-Images/master/images/VSMenu.jpg)
