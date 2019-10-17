@@ -46,3 +46,6 @@ upscaled = mvf.ToYUV(upscaled, css="420", depth=10)
 #output the clip
 upscaled.set_output()
 ```
+
+You can check your script (in which case errors will be spit out at the bottom) or try to preview it:
+ 
