@@ -6,4 +6,4 @@ And you can search for/update them with the "VSRepoGUI" app.
 
 The VapourSynth developers also list quite a few on the VapourSynth home page: http://www.vapoursynth.com/doc/pluginlist.html
 
-And you can import some AviSynth functions into VapourSynth as well: avisynth.nl/index.php/Main_Page
+And you can [import](http://www.vapoursynth.com/doc/functions/loadpluginavs.html) some AviSynth functions into VapourSynth as well: http://avisynth.nl/index.php/External_filters
