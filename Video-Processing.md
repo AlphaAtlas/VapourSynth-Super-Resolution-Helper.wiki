@@ -4,7 +4,14 @@ Scripted neural network parameters aside, `ProcessVideoAuto.vpy` works just like
 
 * In general, artifact removal should be done _before_ running the super resolution functions, while stuff like sharpening, line thickening and so on can be done before or after. 
 
-* You can blend different models together:
+* `mvs.Preview()` is a great way to flip between before/after results. Typically it would look like this:
+```
+origclip = clip
+#do stuff to clip
+out = mvs.Preview([clip, origclip], bits = 10)
+out.set_output()
+
+* You can blend different super_resolution models together:
 ```
 sr1 = super_resolution(clip)
 sr2 = VSGAN.Start(clip)
