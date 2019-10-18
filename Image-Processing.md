@@ -40,4 +40,4 @@ The `ImageProcess` and `AlphaProcess` functions are where the filtering happens.
 
 * Images will pop up in the `VapourSynth_Processing` folder as they're written. 
 
-* There's also `Image_Formats.txt` file showing the resolution and format of every image in the target folder. If any images are broken, there should also be an error file. 
+* There's a `Image_Formats.txt` file showing the resolution and format of every image in the target folder. If any images are broken, there should also be an error file. 
