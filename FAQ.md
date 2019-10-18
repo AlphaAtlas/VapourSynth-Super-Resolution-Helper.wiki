@@ -11,8 +11,8 @@
 
 ### Why make everything portable instead of installed?
 
-* I have a bad experience with CUDA and Python environments. Sometimes pip will fail to properly uninstall something, sometimes I'll uninstall the wrong version, etc. If something goes wrong, and everything's portable, it's often easier to just delete everything and setup a new Python environment, which is one reason why Anaconda has such a sophisticated environment switching system. That's why I started this project. 
+* I have a bad experience with CUDA and Python environments. Sometimes pip will fail to properly uninstall something, sometimes I'll uninstall the wrong version, etc. If something goes wrong, and everything's portable, it's often easier to just delete everything and setup a new Python environment, which is one reason why Anaconda has such a sophisticated environment switching system. That's why I started this personal project. 
 
 ### Linux?
 
-* All this setup is easier on Linux, as you can install/compile pretty much everything you need through pip, Anaconda and/or a few bash commands. So an "installer" like this isn't really necessary, but maybe someone can make an install script...
+* All this setup is easier on Linux, as you can install/compile pretty much everything you need through pip, Anaconda and/or some command in a terminal. So an "installer" like this isn't really necessary, but maybe someone can make an install script...
