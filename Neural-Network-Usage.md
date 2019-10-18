@@ -20,6 +20,8 @@ Note that VSGAN will run on the CPU, but it's _very_ slow. The CPU only version 
 
 WolframRhodium's [Super-Resolution-Zoo](https://github.com/WolframRhodium/Super-Resolution-Zoo) repo has a huge assortment of pre-trained MXNet models, ranging from relatively fast ones like IDN, to high quality ones like ESRGAN and ARAN, to models focused on specific artifacts or use cases. There's also a function in the [muvsfunc script](https://github.com/WolframRhodium/muvsfunc/blob/master/muvsfunc.py) designed to work with these models. Instead of downloading the massive superres repo and copying arguments into your VapourSynth scripts by hand, there's a script to automate the process:
 
+![MissingImage](https://camo.githubusercontent.com/2ff7d1ede1494020b6ea4412c0724d30ed96a302/68747470733a2f2f692e6c656e7364756d702e636f6d2f692f577a4c7655652e676966)
+
 * Double click `_select_neural_networks.bat` 
 * A table with the available neural network categories will appear. Pick one. 
 * SVN will selectively pull that whole category, if necessary, and you'll be prompted to pick a model. 
