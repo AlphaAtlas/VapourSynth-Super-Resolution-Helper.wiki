@@ -30,7 +30,7 @@ The "ImageProcess" and "AlphaProcess" functions are where the filtering happens.
 
 * "AlphaProcess" processes the alpha layer as a grayscale image. If the size doesn't match, it'll be scaled with Spline36 to match the processed images, and if something else is off (like, for example, turning the alpha layer into an RGB image), VapourSynth will get angry and tell you what's wrong. 
 
-"clip = helper.ProcessImages(ImageProcess, AlphaProcess, settings, **settings)" actually runs and writes everything, and "clip" is now a stream of frames with all your images, padded to the size of whatever the biggest image is, and converted to 10 bit RGB. If you want to do something to this stream, for whatever reason, do it after this function and before clip.set_output()
+`ProcessImages()` runs and writes everything, and returns "clip" as a stream of frames with all your images, padded to the size of whatever the biggest image is, and converted to 10 bit RGB. If you want to do something to this stream, for whatever reason, do it after this function and before clip.set_output()
 
 ### Random Tips
  
