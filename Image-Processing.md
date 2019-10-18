@@ -22,7 +22,7 @@ Just change the setting itself, not the setting name.
 
 * The "manual_sr_args" section is for manually adding arguments to sr_args if you're using the super_resolution filter. For example, "manual_sr_args['block_w']=64" will overwrite the default horizontal block size in sr_args to 64.
 
-* You can give VapourSynth more RAM to play with using #core.max_cache_size = (size in MB).
+* You can give VapourSynth more RAM to play with using 'core.max_cache_size = (size in MB)'
 
 The "ImageProcess" and "AlphaProcess" functions are where the filtering happens. VapourSynth filters don't like sequences of images with mismatched formats, so before VapourSynth starts, a script groups images into clips sorted by their size and type, and calls those two functions on each clip. 
 
