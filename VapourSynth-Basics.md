@@ -1,5 +1,7 @@
 For those that aren't familiar with the absolute basics of Python or VapourSynth, I'd recommend skimming through some tutorials:
 
+* https://guide.encode.moe/encoding/basics-and-workflow.html
+
 * https://realpython.com/tutorials/basics/
 
 * https://macilatthefront.blogspot.com/2018/12/using-vapoursynth-for-qtgmc-round-one.html
