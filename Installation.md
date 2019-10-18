@@ -1,6 +1,6 @@
 Installation is simple. Download the latest release, stick it in a (ideally empty) folder, and it will fetch all these things:
 
-* ChaosKing's [VapourSynth Fatpack](https://github.com/theChaosCoder/vapoursynth-portable-FATPACK), which contains a portable version of Python, GUIs for editing, and a ton of VapourSynth plugins and scripts.
+* ChaosKing's [VapourSynth Fatpack](https://github.com/theChaosCoder/vapoursynth-portable-FATPACK), which contains a portable version of Python, VSEdit for editing, and a ton of VapourSynth plugins and scripts, among other things.
 * 7zip, for extracting archives.
 * A copy of this repository.
 * Some minor helper PyPI packages, like pySmartDl and OpenCV.
