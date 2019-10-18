@@ -10,6 +10,7 @@ origclip = clip
 #do stuff to clip
 out = mvs.Preview([clip, origclip], bits = 10)
 out.set_output()
+```
 
 * You can blend different super_resolution models together:
 ```
