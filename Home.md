@@ -1,6 +1,6 @@
 ### Welcome to the VSRH wiki!
 
-### For general upscaling info, check out the GameUpscale Discord:
+For general upscaling info, check out the GameUpscale Discord:
 
 https://discord.gg/cpAUpDK
 
