@@ -6,15 +6,15 @@ At the top, you can import all the scripts/functions you need, just like any oth
 
 Just change the setting itself, not the setting name. 
 
-* `inputfolder` is the path that Python will search for images in. Images in this folder won't be touched, and processed pmages will written to a mirrored directory in a separate folder wherever that directory is. 
+* `inputfolder` is the folder Python will search for images in. Images in this folder won't be touched, and processed images will written to a mirrored directory in a separate folder. 
 
-* `filtermode` can be set to either "filetype" or "similarimage." filetype gets all images that match a specific file extension, similarimage looks at one image and gets all files in "inputfolder" that match that image's dimensions and format. So if, for example, it's a 512x512 image with an alpha layer, 512x512 images without alpha layers will be skipped.
+* `filtermode` can be set to either "filetype" or "similarimage." filetype gets all images that match a specific file extension, similarimage looks at one image and gets all files that match that image's dimensions and format. So if, for example, it's a 512x512 image with an alpha layer, 512x512 images without alpha layers will be skipped.
 
 * `inputimagedir` is the path of the image to match with the "similarimage" filter mode
 
 * `inputformat` is the file extension (like "png") to use with the "filetype" filter mode. 
 
-* `imgformat` is the output file extension (like "png") to write files in, assuming writing is enabled
+* `imgformat` is the output file extension (like "png") to write files with assuming writing is enabled
 
 * `showalpha` and `showoriginal` will interleave alpha layers (if there are any) and a nearest-neighbor scaled version of the original image, for easy comparison. These extra images won't be written as images, but they _will_ be included if you pipe all your images to a video file. 
 
