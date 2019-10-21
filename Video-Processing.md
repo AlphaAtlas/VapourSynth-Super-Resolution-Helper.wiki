@@ -1,6 +1,6 @@
 Scripted neural network parameters aside, `ProcessVideoAuto.vpy` works just like any other VapourSynth script. However, there are a few quirks related to videos and the super resolution filters:
 
-* Some of the pretrained mxnet models are native RGB models, and some are YUV. `super_resolution()` will convert your video to 32 bit RGB/YUV, which means you might have to convert it back with something like `mvs.ToYUV(clip, depth = 10)`.
+* Some of the pretrained mxnet models are native RGB models, and some are YUV. `super_resolution()` will convert your video to 32 bit RGB/YUV, which means you might have to split the planes out with 'ShufflePlanes' and/or convert it back with something like `mvs.ToYUV(clip, depth = 10)`.
 
 * In general, artifact removal should be done _before_ running the super resolution functions, while stuff like sharpening, line thickening and so on can be done before or after. 
 
