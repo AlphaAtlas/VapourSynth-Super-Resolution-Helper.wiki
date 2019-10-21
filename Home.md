@@ -6,7 +6,7 @@ This is basically a installer for ChaosKing's portable VapourSynth FatPack, Wolf
 
 * https://github.com/WolframRhodium/Super-Resolution-Zoo
 
-But it also includes an image processing script that searches a directory for images, run them through VapourSynth functions, and write the processed images to a different folder with the same file structure. It also supports alpha layers, and heterogeneous image collections.  
+But it also includes an image processing script that searches a directory for images, runs them through VapourSynth functions, and writes the processed images to a different folder with the same file structure. It also supports alpha layers, and heterogeneous image collections.  
 
 For general upscaling info, check out the GameUpscale Discord:
 
