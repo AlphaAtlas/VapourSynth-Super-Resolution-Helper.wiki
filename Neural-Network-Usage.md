@@ -36,19 +36,19 @@ For detailed usage, examples, and support, see:
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/examples/super_resolution_mxnet.vpy
 * https://forum.doom9.org/showthread.php?t=175721
 
-Note that muf.super_resolution ONLY takes 32 bit floating point input. If you import mvsfunc, you can convert clips like so:
-'clip = mvs.Depth(clip, depth=32)' 
+Note that muf.super_resolution converts everything to FP32. You can change it back by running something like this after the filter:
+'clip = mvs.Depth(clip, depth=16)' 
 
 
 
 ## Other Methods
 
-WolframRhodium also has an OpenCV (and possibly AMD compatible?) function that can be modified to work with other frameworks: "
+WolframRhodium also has an OpenCV (and possibly AMD compatible?) example that can be modified to work with other frameworks: "
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/examples/super_resolution_opencv.vpy
 There's also a numpy variant (that's already imported with this repo):
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/muvsfunc_numpy.py
 
-Currently, it doesn't seem to support PyTorch models. 
+Currently, OpenCV's loader doesn't seem to support PyTorch models, but I've successfully run Caffe models on AMD GPUs.  
 
 The VapourSynth Fatpack comes with an OpenCL based, Waifu2X scaling filter: 
 * https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-w2xc
