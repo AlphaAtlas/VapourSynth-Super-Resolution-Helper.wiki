@@ -3,7 +3,7 @@ As of now, this installer pulls 2 major super resolution backends:
 ## VSGAN 
 
 The [VSGAN](https://github.com/imPRAGMA/VSGAN) VapourSynth plugin feeds VapourSynth clips into trained PyTorch GAN models, like ESRGAN. Models will need to be manually trained or downloaded. In the VapourSynth script itself, the "path" argument of the VSGAN function should point towards the directory of the ,pth file. For detailed usage, see: 
-* https://gitlab.com/imPRAGMA/VSGAN/wikis/Usage
+* https://github.com/imPRAGMA/VSGAN/wiki
 * https://forum.doom9.org/showthread.php?t=176961
 
 The GameUpscale Wiki hosts quite a few specific and general purpose models, and info on training models yourself: 
