@@ -2,7 +2,7 @@ As of now, this installer pulls 2 major super resolution backends:
 
 ## VSGAN 
 
-The [VSGAN](https://gitlab.com/imPRAGMA/VSGAN) VapourSynth plugin feeds VapourSynth clips into trained PyTorch GAN models, like ESRGAN. Models will need to be manually trained or downloaded. In the VapourSynth script itself, the "path" argument of the VSGAN function should point towards the directory of the pth file. For detailed usage, see: 
+The [VSGAN](https://github.com/imPRAGMA/VSGAN) VapourSynth plugin feeds VapourSynth clips into trained PyTorch GAN models, like ESRGAN. Models will need to be manually trained or downloaded. In the VapourSynth script itself, the "path" argument of the VSGAN function should point towards the directory of the ,pth file. For detailed usage, see: 
 * https://gitlab.com/imPRAGMA/VSGAN/wikis/Usage
 * https://forum.doom9.org/showthread.php?t=176961
 
@@ -43,11 +43,15 @@ Note that muf.super_resolution ONLY takes 32 bit floating point input. If you im
 
 ## Other Methods
 
-WolframRhodium also has an OpenCV (and possibly AMD compatible?) function that seems to work with Caffe models"
+WolframRhodium also has an OpenCV (and possibly AMD compatible?) function that can be modified to work with other frameworks: "
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/examples/super_resolution_opencv.vpy
 There's also a numpy variant (that's already imported with this repo):
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/muvsfunc_numpy.py
 
+Currently, it doesn't seem to support PyTorch models. 
+
 The VapourSynth Fatpack comes with an OpenCL based, Waifu2X scaling filter: 
 * https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-w2xc
 Quality and speed aren't stellar, but it's not bad either. There's also a faster [Caffe version](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-caffe) that only works on Nvidia GPUs. 
+
+But it's not very performant, and the output quality isn't very good. 
