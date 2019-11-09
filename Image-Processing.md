@@ -1,10 +1,6 @@
 In the VapourSynth Editor, open the "ProcessImagesAuto.vpy" file in the "VapourSynthScripts" folder.
 
-At the top, you can import all the scripts/functions you need, just like any other VapourSynth script. Scroll down a little, and you'll get to the "Main" and "Extra" options. All the settings are imported into the "settings" Python dict, hence they're formatted like: 
-
-`settings['setting name'] = r"""the setting itself"""`
-
-Just change the setting itself, not the setting name. 
+At the top, you can import all the scripts/functions you need, just like any other VapourSynth script. Scroll down a little, and you'll get to the "Main" and "Extra" options.
 
 * `inputfolder` is the folder Python will search for images in. Images in this folder won't be touched, and processed images will written to a mirrored directory in a separate folder. 
 
