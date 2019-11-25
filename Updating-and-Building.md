@@ -10,4 +10,4 @@ The image processing script and other stuff from this repo isn't auto updated at
 
 You can build the installer script yourself, or an installer that pulls from the "develop" branch, by pulling this repo and running the .bat files in the "setupscripts" folder.
 
-Building all the individual plugins is something no sane person should do on any OS, much less Windows. 
+Building all the individual plugins from the VS FatPack is something no sane person should do on any OS, much less Windows. 
