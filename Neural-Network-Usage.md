@@ -45,6 +45,7 @@ Note that muf.super_resolution converts everything to FP32. You can change it ba
 
 WolframRhodium also has an OpenCV (and possibly AMD compatible?) example that can be modified to work with other frameworks: "
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/examples/super_resolution_opencv.vpy
+
 There's also a numpy variant (that's already imported with this repo):
 * https://github.com/WolframRhodium/muvsfunc/blob/master/Collections/muvsfunc_numpy.py
 
@@ -52,6 +53,7 @@ Currently, OpenCV's loader doesn't seem to support PyTorch models, but I've succ
 
 The VapourSynth Fatpack comes with an OpenCL based, Waifu2X scaling filter: 
 * https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-w2xc
+
 Quality and speed aren't stellar, but it's not bad either. There's also a faster [Caffe version](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-caffe) that only works on Nvidia GPUs. 
 
 But it's not very performant, and the output quality isn't very good. 
