@@ -54,6 +54,4 @@ Currently, OpenCV's loader doesn't seem to support PyTorch models, but I've succ
 The VapourSynth Fatpack comes with an OpenCL based, Waifu2X scaling filter: 
 * https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-w2xc
 
-Quality and speed aren't stellar, but it's not bad either. There's also a faster [Caffe version](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-caffe) that only works on Nvidia GPUs. 
-
-But it's not very performant, and the output quality isn't very good. 
+However, quality and speed are not very good. There's also a faster [Caffe version](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Waifu2x-caffe), but either should only be used as a last resort.  
