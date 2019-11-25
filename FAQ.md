@@ -1,6 +1,6 @@
 ### Why would anyone want this, as opposed to installing VapourSynth and everything else manually?
 
-* The dependencies for the VSGAN and super_resolution scripts are impossible to package in PyPI or VSRepo, and difficult to install on Windows by hand. For example, cuDNN can't be redistributed, the super-resolution-zoo repo is HUGE, certain packages only work with certain CUDA versions, etc. It's all time consuming and frustrating to manually setup as a beginner, any many of the errors you'd run into provide almost no info. And, for my own use, it streamlines the process of setting all this up on new machines.
+* The dependencies for the VSGAN and super_resolution scripts are impossible to package in PyPI or VSRepo, and difficult to install on Windows by hand. For example, cuDNN can't be redistributed, the super-resolution-zoo repo is HUGE, certain packages only work with certain CUDA versions, etc. It's all time consuming and frustrating to manually setup as a beginner, and many of the errors you'd run into provide almost no info. And, for my own use, it streamlines the process of setting all this up on new machines.
 
 ### Why use VapourSynth instead of Python utilities like ESRGAN Scripts, Gigapixel, Video2X, etc?
 
